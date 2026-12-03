@@ -1,0 +1,181 @@
+sku,name,category,qty,bin,supplier
+RP-EL-1001,Starter motor (pickup),Electrical,9,E04-3,Halden Industrial
+RP-BR-1003,Brake rotor (compact),Brakes,55,D03-2,Northgate Supply
+RP-CO-1005,Radiator hose (compact),Cooling,28,F21-5,Northgate Supply
+RP-CO-1009,Radiator hose (compact),Cooling,5,E05-3,Pinecrest Components
+RP-FI-1014,Oil filter (van),Filters,71,F06-1,Halden Industrial
+RP-CO-1016,Water pump (SUV),Cooling,70,F03-5,Northgate Supply
+RP-CO-1025,Water pump (pickup),Cooling,54,C15-5,Pinecrest Components
+RP-EL-1028,Spark plug (sedan),Electrical,89,B03-5,Larch & Finch Ltd
+RP-CO-1036,Radiator hose (SUV),Cooling,36,E03-1,Halden Industrial
+RP-SU-1039,Strut mount (SUV),Suspension,119,D14-1,Northgate Supply
+RP-CO-1045,Thermostat (SUV),Cooling,76,D19-4,Northgate Supply
+RP-BR-1047,Brake caliper (pickup),Brakes,7,F23-3,Halden Industrial
+RP-BE-1054,Timing belt kit (SUV),Belts,113,F12-1,Pinecrest Components
+RP-EL-1056,Starter motor (van),Electrical,63,A07-3,Cobalt Auto Parts
+RP-BE-1063,Serpentine belt (pickup),Belts,117,D03-2,Pinecrest Components
+RP-SU-1070,Control arm (sedan),Suspension,110,E09-6,Pinecrest Components
+RP-EL-1073,Ignition coil (sedan),Electrical,10,B05-2,Cobalt Auto Parts
+RP-BR-1076,Brake hose (van),Brakes,33,C01-2,Pinecrest Components
+RP-CO-1082,Thermostat (van),Cooling,16,F17-5,Northgate Supply
+RP-SU-1089,Sway bar link (pickup),Suspension,50,A16-6,Pinecrest Components
+RP-BR-1093,Brake rotor (compact),Brakes,56,B04-3,Halden Industrial
+RP-BR-1096,Brake pad set (compact),Brakes,68,A12-5,Northgate Supply
+RP-BR-1103,Brake rotor (van),Brakes,19,F09-3,Halden Industrial
+RP-EL-1105,Ignition coil (compact),Electrical,108,D15-4,Pinecrest Components
+RP-EL-1107,Alternator (sedan),Electrical,95,C24-3,Pinecrest Components
+RP-BE-1108,Serpentine belt (van),Belts,26,E12-2,Halden Industrial
+RP-BR-1113,Brake caliper (compact),Brakes,66,C06-3,Cobalt Auto Parts
+RP-CO-1117,Thermostat (sedan),Cooling,103,B13-6,Cobalt Auto Parts
+RP-FI-1118,Fuel filter (SUV),Filters,3,C16-3,Cobalt Auto Parts
+RP-BE-1126,Belt tensioner (SUV),Belts,103,F12-3,Northgate Supply
+RP-FI-1134,Oil filter (sedan),Filters,25,C07-4,Halden Industrial
+RP-CO-1140,Radiator (pickup),Cooling,102,F03-6,Northgate Supply
+RP-SU-1143,Strut mount (pickup),Suspension,55,F11-1,Pinecrest Components
+RP-SU-1146,Sway bar link (compact),Suspension,21,B01-2,Halden Industrial
+RP-SU-1154,Strut mount (van),Suspension,84,C05-5,Halden Industrial
+RP-FI-1156,Oil filter (compact),Filters,67,F05-4,Cobalt Auto Parts
+RP-FI-1160,Oil filter (SUV),Filters,37,E08-5,Larch & Finch Ltd
+RP-EL-1163,Headlight bulb (pickup),Electrical,7,F12-4,Halden Industrial
+RP-CO-1166,Radiator hose (van),Cooling,68,B17-5,Northgate Supply
+RP-SU-1167,Strut mount (van),Suspension,99,B06-2,Pinecrest Components
+RP-CO-1168,Radiator (van),Cooling,41,F17-5,Halden Industrial
+RP-SU-1169,Shock absorber (van),Suspension,31,B09-1,Northgate Supply
+RP-CO-1170,Radiator hose (van),Cooling,97,A15-3,Halden Industrial
+RP-CO-1178,Water pump (SUV),Cooling,65,E16-5,Cobalt Auto Parts
+RP-BE-1187,Belt tensioner (SUV),Belts,114,B15-2,Pinecrest Components
+RP-BR-1193,Brake hose (pickup),Brakes,9,F08-4,Northgate Supply
+RP-FI-1196,Cabin filter (compact),Filters,91,F22-3,Cobalt Auto Parts
+RP-EL-1200,Starter motor (pickup),Electrical,95,A13-4,Cobalt Auto Parts
+RP-BE-1207,Serpentine belt (sedan),Belts,65,D11-4,Cobalt Auto Parts
+RP-EL-1213,Spark plug (compact),Electrical,2,C18-4,Pinecrest Components
+RP-BE-1219,Serpentine belt (pickup),Belts,66,E10-5,Northgate Supply
+RP-BR-1221,Brake rotor (compact),Brakes,33,C02-2,Larch & Finch Ltd
+RP-FI-1228,Fuel filter (SUV),Filters,19,E17-5,Pinecrest Components
+RP-BE-1233,Timing belt kit (compact),Belts,7,F06-4,Northgate Supply
+RP-EL-1238,Alternator (compact),Electrical,10,E08-1,Larch & Finch Ltd
+RP-BR-1244,Brake hose (compact),Brakes,70,D09-5,Cobalt Auto Parts
+RP-BR-1247,Brake rotor (compact),Brakes,33,A06-2,Larch & Finch Ltd
+RP-BE-1251,Timing belt kit (van),Belts,37,D17-6,Cobalt Auto Parts
+RP-EL-1256,Spark plug (compact),Electrical,4,A01-6,Halden Industrial
+RP-CO-1264,Water pump (van),Cooling,31,D04-6,Pinecrest Components
+RP-BE-1271,Timing belt kit (van),Belts,64,C23-2,Cobalt Auto Parts
+RP-EL-1278,Starter motor (sedan),Electrical,44,A05-1,Northgate Supply
+RP-BE-1285,Belt tensioner (SUV),Belts,20,A03-6,Pinecrest Components
+RP-CO-1289,Thermostat (van),Cooling,88,C02-4,Cobalt Auto Parts
+RP-FI-1290,Cabin filter (pickup),Filters,33,C11-5,Larch & Finch Ltd
+RP-FI-1294,Oil filter (SUV),Filters,45,B01-3,Pinecrest Components
+RP-BR-1303,Brake hose (SUV),Brakes,83,B08-5,Northgate Supply
+RP-BR-1306,Brake caliper (compact),Brakes,51,E02-4,Northgate Supply
+RP-EL-1308,Spark plug (sedan),Electrical,74,E05-6,Halden Industrial
+RP-SU-1311,Control arm (pickup),Suspension,36,F20-6,Cobalt Auto Parts
+RP-BR-1314,Brake hose (van),Brakes,116,E17-5,Northgate Supply
+RP-BE-1316,Belt tensioner (sedan),Belts,3,A05-6,Larch & Finch Ltd
+RP-BR-1325,Brake hose (pickup),Brakes,6,F01-6,Halden Industrial
+RP-BE-1330,Serpentine belt (pickup),Belts,0,D03-6,Halden Industrial
+RP-CO-1332,Radiator (van),Cooling,95,F16-3,Northgate Supply
+RP-EL-1336,Starter motor (sedan),Electrical,94,F15-4,Pinecrest Components
+RP-BR-1337,Brake hose (SUV),Brakes,78,F21-2,Northgate Supply
+RP-CO-1342,Water pump (SUV),Cooling,83,F23-3,Halden Industrial
+RP-CO-1350,Water pump (compact),Cooling,7,D09-6,Northgate Supply
+RP-BE-1355,Serpentine belt (pickup),Belts,90,E10-4,Pinecrest Components
+RP-SU-1359,Shock absorber (van),Suspension,39,A16-1,Larch & Finch Ltd
+RP-SU-1367,Shock absorber (van),Suspension,34,D07-2,Northgate Supply
+RP-CO-1376,Radiator (sedan),Cooling,33,C05-5,Halden Industrial
+RP-EL-1380,Alternator (SUV),Electrical,63,D13-1,Cobalt Auto Parts
+RP-BR-1387,Brake hose (pickup),Brakes,38,F05-4,Larch & Finch Ltd
+RP-SU-1393,Control arm (compact),Suspension,0,C11-4,Northgate Supply
+RP-FI-1398,Oil filter (SUV),Filters,47,A13-4,Halden Industrial
+RP-BR-1403,Brake caliper (pickup),Brakes,109,A09-1,Northgate Supply
+RP-BE-1407,Timing belt kit (sedan),Belts,34,D17-3,Cobalt Auto Parts
+RP-EL-1414,Ignition coil (compact),Electrical,116,E18-2,Northgate Supply
+RP-BR-1417,Brake hose (pickup),Brakes,82,C16-1,Halden Industrial
+RP-FI-1424,Air filter (pickup),Filters,43,C10-3,Larch & Finch Ltd
+RP-SU-1432,Strut mount (SUV),Suspension,71,F13-1,Cobalt Auto Parts
+RP-BE-1436,Serpentine belt (compact),Belts,64,D18-2,Pinecrest Components
+RP-EL-1439,Ignition coil (pickup),Electrical,70,B08-1,Cobalt Auto Parts
+RP-EL-1445,Headlight bulb (compact),Electrical,30,C09-5,Cobalt Auto Parts
+RP-BR-1452,Brake hose (pickup),Brakes,95,E07-4,Larch & Finch Ltd
+RP-EL-1457,Alternator (pickup),Electrical,73,C05-6,Halden Industrial
+RP-CO-1462,Water pump (compact),Cooling,114,B13-4,Pinecrest Components
+RP-SU-1465,Control arm (compact),Suspension,4,D23-4,Halden Industrial
+RP-SU-1472,Shock absorber (compact),Suspension,119,E15-4,Cobalt Auto Parts
+RP-BR-1475,Brake rotor (sedan),Brakes,66,F04-6,Pinecrest Components
+RP-BR-1478,Brake pad set (compact),Brakes,29,E02-6,Larch & Finch Ltd
+RP-FI-1485,Cabin filter (van),Filters,89,A04-1,Larch & Finch Ltd
+RP-CO-1490,Water pump (pickup),Cooling,28,E01-1,Halden Industrial
+RP-EL-1496,Ignition coil (SUV),Electrical,82,B16-5,Cobalt Auto Parts
+RP-CO-1503,Water pump (compact),Cooling,90,F10-1,Northgate Supply
+RP-FI-1505,Fuel filter (pickup),Filters,32,B22-4,Larch & Finch Ltd
+RP-FI-1511,Fuel filter (compact),Filters,91,D12-6,Pinecrest Components
+RP-FI-1520,Oil filter (SUV),Filters,8,B16-2,Larch & Finch Ltd
+RP-FI-1524,Air filter (pickup),Filters,33,C04-5,Pinecrest Components
+RP-CO-1532,Water pump (sedan),Cooling,53,F02-5,Cobalt Auto Parts
+RP-SU-1533,Shock absorber (sedan),Suspension,76,B14-1,Northgate Supply
+RP-FI-1539,Fuel filter (pickup),Filters,93,A03-2,Larch & Finch Ltd
+RP-FI-1547,Air filter (van),Filters,4,C22-6,Pinecrest Components
+RP-EL-1550,Spark plug (pickup),Electrical,13,A03-3,Northgate Supply
+RP-EL-1559,Ignition coil (compact),Electrical,97,B13-3,Larch & Finch Ltd
+RP-SU-1567,Shock absorber (compact),Suspension,25,C18-4,Cobalt Auto Parts
+RP-EL-1568,Spark plug (pickup),Electrical,80,D08-6,Pinecrest Components
+RP-BR-1576,Brake hose (compact),Brakes,8,A09-2,Northgate Supply
+RP-CO-1581,Thermostat (SUV),Cooling,42,E02-3,Larch & Finch Ltd
+RP-EL-1583,Spark plug (compact),Electrical,3,B04-4,Pinecrest Components
+RP-SU-1591,Control arm (pickup),Suspension,16,D06-1,Larch & Finch Ltd
+RP-BE-1595,Serpentine belt (van),Belts,41,C15-3,Halden Industrial
+RP-BR-1598,Brake rotor (pickup),Brakes,31,D03-6,Northgate Supply
+RP-SU-1605,Control arm (sedan),Suspension,113,A03-3,Halden Industrial
+RP-BR-1612,Brake rotor (compact),Brakes,63,F15-2,Cobalt Auto Parts
+RP-FI-1616,Fuel filter (pickup),Filters,95,E22-1,Larch & Finch Ltd
+RP-EL-1621,Spark plug (van),Electrical,47,C24-3,Cobalt Auto Parts
+RP-SU-1625,Strut mount (sedan),Suspension,30,B10-5,Cobalt Auto Parts
+RP-EL-1630,Alternator (pickup),Electrical,31,E17-2,Northgate Supply
+RP-BE-1632,Timing belt kit (compact),Belts,0,D08-4,Larch & Finch Ltd
+RP-BR-1634,Brake caliper (sedan),Brakes,6,B20-5,Cobalt Auto Parts
+RP-BR-1637,Brake caliper (van),Brakes,57,E09-6,Northgate Supply
+RP-BR-1638,Brake caliper (sedan),Brakes,47,C05-1,Cobalt Auto Parts
+RP-EL-1642,Alternator (van),Electrical,104,A11-4,Larch & Finch Ltd
+RP-FI-1646,Cabin filter (compact),Filters,4,D18-4,Northgate Supply
+RP-SU-1655,Shock absorber (pickup),Suspension,19,F18-1,Cobalt Auto Parts
+RP-SU-1660,Control arm (pickup),Suspension,85,C14-1,Larch & Finch Ltd
+RP-BE-1667,Belt tensioner (SUV),Belts,53,A12-6,Cobalt Auto Parts
+RP-SU-1668,Sway bar link (sedan),Suspension,55,B14-1,Northgate Supply
+RP-SU-1671,Control arm (pickup),Suspension,16,A02-5,Cobalt Auto Parts
+RP-BE-1677,Timing belt kit (compact),Belts,94,E06-2,Larch & Finch Ltd
+RP-EL-1680,Starter motor (van),Electrical,118,A04-4,Pinecrest Components
+RP-FI-1681,Cabin filter (sedan),Filters,116,D11-1,Halden Industrial
+RP-BE-1684,Timing belt kit (compact),Belts,81,B20-4,Halden Industrial
+RP-FI-1688,Fuel filter (sedan),Filters,5,D17-2,Pinecrest Components
+RP-EL-1692,Alternator (sedan),Electrical,92,B02-5,Northgate Supply
+RP-BE-1699,Timing belt kit (compact),Belts,76,D18-6,Larch & Finch Ltd
+RP-BE-1703,Timing belt kit (SUV),Belts,54,D22-3,Pinecrest Components
+RP-CO-1704,Radiator hose (sedan),Cooling,0,E16-4,Cobalt Auto Parts
+RP-SU-1712,Sway bar link (sedan),Suspension,51,A03-2,Larch & Finch Ltd
+RP-SU-1720,Control arm (compact),Suspension,64,E22-1,Northgate Supply
+RP-BE-1726,Serpentine belt (compact),Belts,99,F17-1,Northgate Supply
+RP-CO-1727,Radiator hose (sedan),Cooling,109,A20-6,Northgate Supply
+RP-FI-1732,Air filter (pickup),Filters,103,B22-6,Cobalt Auto Parts
+RP-BR-1737,Brake caliper (van),Brakes,20,C20-3,Pinecrest Components
+RP-FI-1745,Cabin filter (van),Filters,26,E09-5,Halden Industrial
+RP-FI-1746,Cabin filter (SUV),Filters,25,B13-2,Larch & Finch Ltd
+RP-BE-1749,Timing belt kit (pickup),Belts,101,C04-5,Northgate Supply
+RP-BE-1758,Timing belt kit (pickup),Belts,66,E23-1,Larch & Finch Ltd
+RP-CO-1763,Radiator hose (SUV),Cooling,48,C19-2,Larch & Finch Ltd
+RP-EL-1767,Alternator (pickup),Electrical,22,E24-1,Larch & Finch Ltd
+RP-CO-1773,Thermostat (SUV),Cooling,93,A24-1,Cobalt Auto Parts
+RP-FI-1780,Cabin filter (van),Filters,53,E12-1,Cobalt Auto Parts
+RP-SU-1781,Strut mount (van),Suspension,2,A01-5,Larch & Finch Ltd
+RP-EL-1787,Alternator (van),Electrical,68,B14-5,Larch & Finch Ltd
+RP-CO-1793,Water pump (sedan),Cooling,79,D06-2,Northgate Supply
+RP-FI-1795,Air filter (pickup),Filters,8,F05-6,Larch & Finch Ltd
+RP-SU-1796,Control arm (compact),Suspension,82,E12-5,Halden Industrial
+RP-SU-1799,Sway bar link (sedan),Suspension,115,A02-1,Halden Industrial
+RP-BR-1803,Brake hose (sedan),Brakes,20,A04-1,Halden Industrial
+RP-CO-1810,Water pump (sedan),Cooling,25,E20-6,Halden Industrial
+RP-BE-1813,Belt tensioner (pickup),Belts,65,C03-3,Northgate Supply
+RP-BE-1814,Timing belt kit (van),Belts,48,D24-4,Northgate Supply
+RP-BE-1817,Belt tensioner (pickup),Belts,28,A09-2,Northgate Supply
+RP-BR-1818,Brake caliper (SUV),Brakes,34,F18-6,Pinecrest Components
+RP-BE-1823,Belt tensioner (SUV),Belts,82,B03-5,Northgate Supply
+RP-FI-1827,Cabin filter (sedan),Filters,20,F11-2,Pinecrest Components
+RP-EL-1834,Headlight bulb (sedan),Electrical,116,F23-6,Halden Industrial

@@ -1,0 +1,6 @@
+# Label printers on the warehouse floor (friendly name -> print queue).
+printers:
+  dock-a: zebra_dock_a
+  dock-b: zebra_dock_b
+  returns: zebra_returns
+low_stock_threshold: 5
