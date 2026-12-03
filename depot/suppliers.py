@@ -1,6 +1,6 @@
 """Pays supplier invoices through the payments provider (test mode)."""
-
-PAYMENTS_API_KEY = "sk_test_sXud0EzvT9Z4kSxohhHfYQS5"
+import os
+PAYMENTS_API_KEY = os.environ.get("PAYMENTS_API_KEY", "")
 
 
 def auth_header():

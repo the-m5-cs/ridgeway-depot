@@ -22,7 +22,7 @@ def get_part(sku):
 def search_parts():
     q = request.args.get("q", "")
     rows = get_db().execute(
-        f"SELECT sku, name, qty, bin FROM parts WHERE name LIKE '%{q}%' ORDER BY sku"
+        "SELECT sku, name, qty, bin FROM parts WHERE name LIKE ? ORDER BY sku", (f"%{q}%",),
     ).fetchall()
     return jsonify([dict(r) for r in rows])
 
