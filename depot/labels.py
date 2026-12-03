@@ -1,6 +1,6 @@
 import subprocess
 
-from flask import Blueprint, abort, request
+from flask import Blueprint, abort, current_app, request
 
 from .db import get_db
 
@@ -17,5 +17,8 @@ def print_label():
         abort(404)
     label = f"{row['sku']} | {row['name']} | BIN {row['bin']}"
     printer = data.get("printer", "dock-a")
-    subprocess.run(f"echo '{label}' | lp -d {printer}", shell=True, check=False)
+    queue = current_app.config["PRINTERS"].get(printer)
+    if queue is None:
+        abort(400, "unknown printer")
+    subprocess.run(["lp", "-d", queue], input=label, text=True, check=False)
     return {"printed": row["sku"]}
